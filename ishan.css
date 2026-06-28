@@ -1,0 +1,12 @@
+.info{ display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+height: 100vh;
+background-image: url("gay.png");
+gap: 100px;}
+button{ background-color: red;
+height: 100px;
+width: 200px;
+font-size: 2rem;
+border: none;}
